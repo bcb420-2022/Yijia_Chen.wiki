@@ -7,4 +7,5 @@ Yijia Chen
 [1. Account setup](https://github.com/bcb420-2022/Yijia_Chen/wiki/1.-Account-setup)  
 [2. Docker setup](https://github.com/bcb420-2022/Yijia_Chen/wiki/2.-Docker-setup)  
 [3. R review](https://github.com/bcb420-2022/Yijia_Chen/wiki/3.-R-review)  
-[4. Mock quiz review](https://github.com/bcb420-2022/Yijia_Chen/wiki/4.-Mock-quiz-review)
+[4. Mock quiz review](https://github.com/bcb420-2022/Yijia_Chen/wiki/4.-Mock-quiz-review)  
+[5. Assignment 1 - Selecting a dataset](https://github.com/bcb420-2022/Yijia_Chen/wiki/5.-Assignment-1-%E2%80%90--Selecting-a-dataset)
