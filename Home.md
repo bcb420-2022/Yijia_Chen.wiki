@@ -1,6 +1,5 @@
 ## About
-Yijia Chen  
-4th year BCB & CS specs
+Yijia Chen
 
 ## Course Journal
 
