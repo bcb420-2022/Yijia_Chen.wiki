@@ -11,4 +11,5 @@ Yijia Chen
 [6. Annotation sources - H-InvDB](https://github.com/bcb420-2022/Yijia_Chen/wiki/6.-Annotation-sources-%E2%80%90-H%E2%80%90InvDB)  
 [7. g:Profiler](https://github.com/bcb420-2022/Yijia_Chen/wiki/7.-G:Profiler)  
 [8. Assignment 2 - Additional work and details](https://github.com/bcb420-2022/Yijia_Chen/wiki/8.-Assignment-2-%E2%80%90-Additional-work-and-details)  
-[9. GSEA](https://github.com/bcb420-2022/Yijia_Chen/wiki/9.-GSEA)
+[9. GSEA](https://github.com/bcb420-2022/Yijia_Chen/wiki/9.-GSEA)  
+[10. Assignment 3 - Dataset Pathway and Network Analysis](https://github.com/bcb420-2022/Yijia_Chen/wiki/10.-Assignment-3-%E2%80%90-Dataset-Pathway-and-Network-Analysis)
