@@ -12,4 +12,4 @@ Yijia Chen
 [07. g:Profiler](https://github.com/bcb420-2022/Yijia_Chen/wiki/07.-G:Profiler)  
 [08. Assignment 2 - Additional work and details](https://github.com/bcb420-2022/Yijia_Chen/wiki/08.-Assignment-2-%E2%80%90-Additional-work-and-details)  
 [09. GSEA](https://github.com/bcb420-2022/Yijia_Chen/wiki/09.-GSEA)  
-[10. Assignment 3 - Dataset Pathway and Network Analysis](https://github.com/bcb420-2022/Yijia_Chen/wiki/10.-Assignment-3-%E2%80%90-Dataset-Pathway-and-Network-Analysis)
+[10. Assignment 3 - Dataset pathway and network analysis](https://github.com/bcb420-2022/Yijia_Chen/wiki/10.-Assignment-3-%E2%80%90-Dataset-pathway-and-network-analysis)
